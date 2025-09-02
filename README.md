@@ -1,2 +1,2 @@
 # STATS-507-Coursework
-This repository aims to record some course materials of class STATS 507 "Data Science and Analytics using Python" in University of Michigan.
+This repository aims to record some course materials of STATS 507 "Data Science and Analytics using Python" in University of Michigan. STATS 507 aims to equip students with some expertise in software tools that are currently popular among data scientists in academia and industry, such as python, SQL and some deep learning methods. I'll upload the course homework and some notes I take to this repository to help me review the course.
